@@ -1,0 +1,255 @@
+/* .container{
+    display: flex;
+    gap: 290px;
+    padding-inline: 200px;
+    padding-top: 120px;
+    
+  }
+  h1 span{
+    color: aqua;
+    text-shadow: 1px 3px 4px rgba(0, 255, 255, 0.5);
+  }
+  h1 {
+    margin-bottom: 5px;
+  }
+  h4 {
+    margin-top: 0;
+    margin-bottom: 6px;
+    font-size: 18px;
+  }
+  
+  .span {
+    color: aqua;
+    transition: color 3s ease-in-out 0.3s;
+  }
+
+  .span {
+    display:inline-flex;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: typing 5s infinite;
+  }
+  
+  @keyframes typing {
+    from { width:0 }
+    to { width: 14ch }
+  }
+  
+
+  .span:hover {
+    color: white;
+  }
+  p{
+    font-size: 15px;
+   }
+  
+  .fafa{
+   display: flex;
+   gap: 15px;
+   padding-block: 10px;
+   
+  }
+  .size{
+    height: 35px;
+    width: 35px;
+    border: 1px solid aqua;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+  .size i{
+    padding: 9px;
+    font-size: 20px;
+    color: aqua;
+  }
+  .size i:hover{
+     background-color: aqua;
+     color:black;
+     box-shadow: 1px 3px 4px rgba(0, 255, 255, 0.5);
+  }
+  .btn1 {
+    display: flex;
+    align-self: flex-start;
+    gap: 15px;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+   
+  }
+  .btn1 button{
+    padding: 6px 20px;
+    border-radius: 20px;
+    font-size: 15px;
+    border: 1px solid aqua;
+    background-color: black;
+    color:aqua;
+    margin-top: 10px;
+    box-shadow: 1px 3px 4px rgba(0, 255, 255, 0.5);
+  }
+  .btn1 button:hover{
+    background-color: aqua;
+    color: black;
+  }
+  .img_border1{
+    height:280px;
+    width: 280px;
+    border-radius: 50%;
+    border: 2px solid rgba(0, 255, 255, 0.5);
+    overflow: hidden;
+    background-color: aqua;
+    box-shadow:6px 6px 455px rgba(0, 255, 255, 0.5) ;
+  }
+  
+  .img_border_1{
+    height: 320px;
+    padding: 20px 38px;
+    border: 1px solid white;
+    border-radius: 50%;
+    box-shadow: 1px 1px 26px white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  @media (max-width: 768px) {
+    .header{
+      margin-bottom:30px;
+    }
+    .container{
+      display: grid;
+      gap:100px;
+      justify-content: center;
+      align-items: center;
+      padding-top: 80px;
+    }
+    .img_border1{
+      
+      height:300px;
+      width: 300px;
+    }
+    .img_border_1{
+      height: 320px;
+      width: 320px;
+      border: 1px solid white;
+      border-radius: 50%;
+      padding: 20px;
+      box-shadow: 1px 1px 26px white;
+    }
+  } */
+   /* Universal Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(15, 13, 13);
+  overflow-x: hidden;
+}
+
+/* Container Settings */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 100px 8%;
+  color: white;
+  gap: 100px;
+}
+
+.cont1 {
+  flex: 1;
+  min-width: 300px;
+}
+
+h1 { font-size: 3.5rem; margin-bottom: 10px; }
+h1 span { color: aqua; text-shadow: 1px 3px 4px rgba(0, 255, 255, 0.5); }
+h4 { font-size: 24px; margin-bottom: 10px; }
+
+/* Typing Animation Wapis Add Kiya */
+.span {
+  color: aqua;
+  display: inline-flex;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid aqua;
+  animation: typing 5s steps(20) infinite;
+  width: 14ch; /* Initial width for fallback */
+}
+
+@keyframes typing {
+  0%, 100% { width: 0; }
+  50%, 90% { width: 14ch; }
+}
+
+p { font-size: 16px; line-height: 1.6; color: #ccc; margin-bottom: 20px; }
+
+/* Social Icons */
+.fafa { display: flex; gap: 15px; padding-block: 15px; }
+.size {
+  height: 45px; width: 45px; border: 1px solid aqua; border-radius: 50%;
+  display: flex; justify-content: center; align-items: center; 
+  transition: 0.4s ease; cursor: pointer;
+}
+.size i { color: aqua; font-size: 20px; }
+.size:hover { 
+  background-color: aqua; 
+  box-shadow: 0 0 20px aqua; 
+}
+.size:hover i { color: black; }
+
+/* Buttons */
+.btn1 { display: flex; gap: 15px; margin-top: 15px; }
+.btn1 button {
+  padding: 12px 28px; border-radius: 25px; border: 1px solid aqua;
+  background: transparent; color: aqua; cursor: pointer; 
+  transition: 0.4s; font-weight: 600;
+}
+.btn1 button:hover { 
+  background: aqua; 
+  color: black; 
+  box-shadow: 0 0 25px aqua; 
+}
+
+/* Image Styling */
+.img_border_1 {
+  height: 380px; width: 380px; border: 1.5px solid white; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 1px 1px 20px white; flex-shrink: 0;
+}
+
+.img_border1 {
+  height: 320px; width: 320px; border-radius: 50%;
+  overflow: hidden; background-color: aqua; border: 2px solid aqua;
+}
+
+.img_border1 img { width: 100%; height: 100%; object-fit: cover; }
+
+/* --- RESPONSIVE LOGIC --- */
+@media (max-width: 992px) {
+  /* Header Image Hide */
+  .header-img-hide {
+    display: none !important;
+  }
+
+  .container {
+    padding: 35px 5%;
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .fafa, .btn1 { justify-content: center; }
+  
+  h1 { font-size: 2.8rem; }
+  
+  /* Text align for mobile typing */
+  .cont1 { display: flex; flex-direction: column; align-items: center; }
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 2.2rem; }
+  p { font-size: 14px; }
+}

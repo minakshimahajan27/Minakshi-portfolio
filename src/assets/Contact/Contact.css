@@ -1,0 +1,192 @@
+/* .contact {
+    padding: 10px 20px;
+    text-align: center;
+  }
+  .contact h1 {
+    justify-self:center;
+    text-align: center;
+    font-size: 45px;
+    font-weight: 600;
+  }
+  .contact h1 span {
+    color:aqua;
+  }
+  .Main_box {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    max-width: 800px;
+    margin-top: 50px;
+  }
+  .input-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    width: 70%;
+  }
+  
+  .input-box input {
+    flex: 1 1 calc(50% - 20px);
+    padding: 12px 15px;
+    border: 1px solid aqua;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: black;
+    color:#84878a
+  }
+  .message-box {
+    width: 100%;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+   }
+  textarea {
+    width: 100%;
+    padding: 36px;
+    font-size: 16px;
+     border: 1px solid aqua;
+    border-radius: 5px;
+    background-color: black;
+  }
+  .btn {
+    align-self: flex-start;
+    padding: 12px 25px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px; 
+  }
+  .btn:hover {
+    background-color: #0056b3;
+  } */
+   .contact {
+    padding: 50px 20px;
+    text-align: center;
+    background-color:rgb(15, 13, 13); /* Pure portfolio theme ke liye */
+    color: white;
+}
+
+.contact h1 {
+    font-size: 45px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.contact h1 span {
+    color: aqua;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+.Main_box {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /* Height dono side barabar rakhne ke liye */
+    gap: 30px;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column; /* Inputs ko vertical stack kiya */
+    gap: 20px;
+    width: 50%;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid aqua;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #0c0c0c;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.message-box {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+textarea {
+    width: 100%;
+    height: 70px; /* Desktop par inputs ke barabar height */
+    min-height: 200px;
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid aqua;
+    border-radius: 8px;
+    background-color: #0c0c0c;
+    color: white;
+    outline: none;
+    resize: none;
+}
+
+input:focus, textarea:focus {
+    box-shadow: 0 0 15px aqua;
+}
+
+.btn {
+    width: 100%; /* Button full width */
+    padding: 15px;
+    background-color: aqua;
+    color:black;
+    font-size: 18px;
+    font-weight: 400;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+.btn:hover {
+    background-color: #4ee6f7;
+    transform: translateY(-2px);
+}
+
+/* --- Responsive Media Queries --- */
+
+@media (max-width: 850px) {
+    .Main_box {
+        flex-direction: column; /* Tablet aur Mobile par ek ke niche ek */
+        width: 100%;
+        padding-inline: 15px;
+    }
+
+    .input-box, .message-box {
+        width: 100%; /* Full width on small screens */
+    }
+
+    .contact h1 {
+        font-size: 35px;
+    }
+
+    textarea {
+        height: 200px; /* Mobile par fixed height */
+    }
+}
+
+@media (max-width: 480px) {
+    .contact h1 {
+        font-size: 28px;
+    }
+    
+    .input-box input, textarea, .btn {
+        font-size: 14px;
+        padding: 12px;
+    }
+}
