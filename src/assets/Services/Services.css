@@ -1,10 +1,10 @@
-
+/* 
 
    .services1 {
-    background-color: rgb(15, 13, 13); /* Background for visibility */
+    background-color: rgb(15, 13, 13); 
     padding-bottom: 50px;
     margin-top: 50px;
-    overflow-x: hidden; /* Animation screen se bahar na jaye */
+    overflow-x: hidden; 
 }
 
 .services1 h1 {
@@ -17,7 +17,7 @@
 
 .services2 {
     display: flex;
-    gap: 40px; /* Gap thoda kam kiya taaki balance rahe */
+    gap: 40px;
     justify-content: center;
     padding-inline: 20px;
 }
@@ -54,7 +54,7 @@
     color: black;
 }
 
-/* --- ANIMATIONS (Aapka Original Logic) --- */
+
 @keyframes slideInLeft {
     0% { opacity: 0; transform: translateX(-100%); }
     100% { opacity: 1; transform: translateX(0); }
@@ -69,7 +69,7 @@
     opacity: 0;
 }
 
-/* Odd boxes left se aayenge, Even boxes right se */
+
 .services2 .ser_box:nth-child(odd) {
     animation: slideInLeft 1.5s ease-out forwards;
 }
@@ -78,14 +78,14 @@
     animation: slideInRight 1.5s ease-out forwards;
 }
 
-/* --- RESPONSIVE SETTINGS --- */
+
 
 @media (max-width: 992px) {
     .services2 {
         gap: 20px;
     }
     .ser_box {
-        width: 100%; /* Tablet par width adjust hogi */
+        width: 100%; 
     }
 }
 
@@ -95,21 +95,83 @@
     }
 
     .services2 {
-        flex-direction: column; /* Cards ek ke niche ek aayenge */
+        flex-direction: column;
         align-items: center;
-        gap: 0; /* Gap zero karke margin-top se handle karenge */
+        gap: 0; 
     }
 
     .ser_box {
-        width: 90%; /* Mobile par full width se thoda kam */
+        width: 90%; 
         max-width: 400px;
-        margin-top: 30px; /* Cards ke beech ka gap */
+        margin-top: 30px; 
     }
 
-    /* Mobile par horizontal animation hata dena behtar hai taaki side scroll na aaye, 
-       par maine wahi rakha hai jo aapne manga tha */
     .services2 .ser_box:nth-child(odd), 
     .services2 .ser_box:nth-child(even) {
-        animation-duration: 1s; /* Mobile pe animation thoda fast */
+        animation-duration: 1s; 
+    }
+} */
+
+/* Services Section Ka Naya Look */
+.services-container {
+    background-color: rgb(15, 13, 13);
+    padding: 80px 0;
+    color: white;
+    overflow: hidden;
+}
+
+.services-title {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 60px;
+}
+
+.services-title span {
+    color: aqua;
+}
+
+.services-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 0 10%;
+}
+
+.service-new-card {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 238, 255, 0.1);
+    border-bottom: 4px solid  aqua;; /* Sirf niche moti line */
+    transition: all 0.4s ease;
+    position: relative;
+    top: 0;
+}
+
+.service-new-card:hover {
+    top: -10px; /* Hover pe card upar uthega */
+    background: rgba(0, 238, 255, 0.05);
+    box-shadow: 0 10px 30px rgba(0, 238, 255, 0.2);
+    border-top: 1px solid aqua;
+}
+
+.service-new-card h3 {
+    color: aqua;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.service-new-card p {
+    color: #bbb;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .services-wrapper {
+        grid-template-columns: 1fr;
+        padding: 0 5%;
     }
 }

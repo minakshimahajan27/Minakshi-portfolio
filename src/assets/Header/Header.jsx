@@ -6,6 +6,7 @@ import About from '../About/About'
 import Education from '../Education/Education'
 import Services from '../Services/Services'
 import Contact from '../Contact/Contact'
+import Experience from '../Experience'
 
 export default function Header() {
   return (
@@ -43,6 +44,7 @@ Always eager to learn new technologies and improve my development skills.</p>
 
       <About/>
       <Education/>
+      <Experience/>
       <Services/>
       <Contact/>         
     </>
